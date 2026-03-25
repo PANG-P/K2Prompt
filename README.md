@@ -7,5 +7,5 @@ The contents in the 0_Segmentation directory mainly consist of the segmentation 
 # Keyframe Selection Module
 The main code for calculating the keyframes based on the coarse segmentation results is located in the 1_K-Means directory. The function input is the directory containing the png files (each tumor mask is a png file) 
 
-# Keyframe Prompt and Fine Segmentation Module
+# Keyframe Prompt and ReSegmentation Module
 The main content in the 2_KeyFrame directory is the code for refining the segmentation of non-keyframes based on potential vectors from keyframes. The main function is located in unet_model.py -> Class MultiScaleTrans(). The input of the function consists of two parts: the coarse segmentation result of keyframes and the original image of non-keyframes. The specific operation can be found in data_loader.py.
